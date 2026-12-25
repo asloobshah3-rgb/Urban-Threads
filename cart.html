@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Your cart — Urban Threads</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Urban Threads is a streetwear store in Karachi. Browse tees, hoodies, caps and bottoms and order online."
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body data-page="cart">
+    <header>
+      <div class="w nv">
+        <a class="logo" href="index.html">urban<i>.</i>threads</a
+        ><button id="mb" aria-label="Menu">☰</button>
+        <nav id="nv">
+          <a data-p="home" href="index.html">Home</a
+          ><a data-p="shop" href="shop.html">Shop</a
+          ><a class="cartl" data-p="cart" href="cart.html"
+            >Cart <span class="cc">0</span></a
+          >
+        </nav>
+      </div>
+    </header>
+    <main>
+      <section>
+        <div class="w">
+          <h2>Your cart</h2>
+          <div id="cartwrap">
+            <div class="cl">
+              <div class="box" id="items"></div>
+              <aside class="box" id="side">
+                <h3 style="margin-bottom: 12px">Order summary</h3>
+                <div class="sum">
+                  <div><span>Subtotal</span><b id="sub"></b></div>
+                  <div><span>Delivery</span><b id="ship"></b></div>
+                  <div class="t"><span>Total</span><span id="tot"></span></div>
+                </div>
+                <form class="co" id="co" novalidate>
+                  <input
+                    id="nm"
+                    placeholder="Full name"
+                    autocomplete="name"
+                    aria-label="Full name"
+                  /><input
+                    id="ph"
+                    placeholder="Phone: 03001234567"
+                    inputmode="tel"
+                    aria-label="Phone"
+                  /><textarea
+                    id="ad"
+                    rows="3"
+                    placeholder="Delivery address"
+                    aria-label="Address"
+                  ></textarea
+                  ><button class="btn" type="submit">
+                    Place order (cash on delivery)
+                  </button>
+                  <p class="msg" id="cm"></p>
+                </form>
+              </aside>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="w">
+        <span>© 2026 Urban Threads. A concept website.</span
+        ><span>Free delivery over Rs 8,000</span>
+      </div>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>

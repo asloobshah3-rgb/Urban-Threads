@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Urban Threads — Streetwear from Karachi</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Urban Threads is a streetwear store in Karachi. Browse tees, hoodies, caps and bottoms and order online."
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body data-page="home">
+    <header>
+      <div class="w nv">
+        <a class="logo" href="index.html">urban<i>.</i>threads</a
+        ><button id="mb" aria-label="Menu">☰</button>
+        <nav id="nv">
+          <a data-p="home" href="index.html">Home</a
+          ><a data-p="shop" href="shop.html">Shop</a
+          ><a class="cartl" data-p="cart" href="cart.html"
+            >Cart <span class="cc">0</span></a
+          >
+        </nav>
+      </div>
+    </header>
+    <main>
+      <div class="w hero">
+        <div>
+          <span class="tag">New season · 2026</span>
+          <h1>Wear it loud.</h1>
+          <p>
+            Clean cuts, heavy fabrics and colors that stand out. Streetwear made
+            for Karachi weather and Karachi nights.
+          </p>
+          <a class="btn" href="shop.html">Shop all</a
+          ><a class="btn o" href="shop.html?c=Jackets">Jackets</a>
+        </div>
+        <div class="big">
+          <span>New</span
+          ><img src="img/p17.jpg" alt="Black hooded biker jacket" />
+        </div>
+      </div>
+      <section>
+        <div class="w">
+          <h2>Shop by category</h2>
+          <div class="cats">
+            <a class="cat" href="shop.html?c=Tops"><b>Tops</b><span>→</span></a
+            ><a class="cat" href="shop.html?c=Jackets"
+              ><b>Jackets</b><span>→</span></a
+            ><a class="cat" href="shop.html?c=Bags"
+              ><b>Bags</b><span>→</span></a
+            >
+          </div>
+        </div>
+      </section>
+      <section>
+        <div class="w">
+          <div class="row">
+            <h2>Best sellers</h2>
+            <a href="shop.html"><u>View all</u></a>
+          </div>
+          <div class="grid" id="featured"></div>
+        </div>
+      </section>
+      <section>
+        <div class="w">
+          <div class="band">
+            <div>
+              <h2>Get 10% off your first order</h2>
+              <p>Join the list for drops, restocks and a welcome code.</p>
+            </div>
+            <form id="nlf" novalidate>
+              <div class="nl">
+                <input
+                  id="nle"
+                  type="email"
+                  placeholder="you@example.com"
+                  aria-label="Email"
+                /><button class="btn" style="background: var(--ac)">
+                  Subscribe
+                </button>
+              </div>
+              <p class="msg" id="nlm"></p>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="w">
+        <span>© 2026 Urban Threads. A concept website.</span
+        ><span>Free delivery over Rs 8,000</span>
+      </div>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>

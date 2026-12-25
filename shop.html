@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Shop — Urban Threads</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Urban Threads is a streetwear store in Karachi. Browse tees, hoodies, caps and bottoms and order online."
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body data-page="shop">
+    <header>
+      <div class="w nv">
+        <a class="logo" href="index.html">urban<i>.</i>threads</a
+        ><button id="mb" aria-label="Menu">☰</button>
+        <nav id="nv">
+          <a data-p="home" href="index.html">Home</a
+          ><a data-p="shop" href="shop.html">Shop</a
+          ><a class="cartl" data-p="cart" href="cart.html"
+            >Cart <span class="cc">0</span></a
+          >
+        </nav>
+      </div>
+    </header>
+    <main>
+      <section>
+        <div class="w">
+          <h2>Shop</h2>
+          <div class="tools">
+            <input
+              id="q"
+              type="search"
+              placeholder="Search products"
+              aria-label="Search"
+            /><select id="sort" aria-label="Sort">
+              <option value="">Featured</option>
+              <option value="low">Price: low to high</option>
+              <option value="high">Price: high to low</option>
+              <option value="az">Name: A to Z</option>
+            </select>
+          </div>
+          <div class="chips" id="chips"></div>
+          <p style="color: var(--mu); margin-bottom: 16px" id="count"></p>
+          <div class="grid" id="grid"></div>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="w">
+        <span>© 2026 Urban Threads. A concept website.</span
+        ><span>Free delivery over Rs 8,000</span>
+      </div>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
